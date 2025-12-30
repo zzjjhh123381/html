@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>随机灵感卡片生成器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 随机灵感卡片生成器</h1>
+            <p class="subtitle">点击按钮，获取今日灵感</p>
+        </header>
+        
+        <main>
+            <div class="card-container">
+                <div id="inspirationCard" class="card">
+                    <div class="card-content">
+                        <div class="quote-icon">💭</div>
+                        <p id="quoteText" class="quote-text">点击下方按钮开始</p>
+                        <p id="authorText" class="author-text"></p>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="generateBtn" class="generate-btn">生成新灵感</button>
+            
+            <div class="stats">
+                <p>已生成 <span id="counter">0</span> 张卡片</p>
+            </div>
+        </main>
+        
+        <footer>
+            <p>让灵感点亮你的每一天</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
